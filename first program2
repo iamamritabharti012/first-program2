@@ -1,0 +1,19 @@
+#include<stdio.h>
+int main()
+{
+	int num1,num2,sum,sub,mult,divi;
+	num1=10;
+	num2=2;
+	sum=num1+num2;
+	sub=num1-num2;
+	mult=num1*num2;
+	divi=num1/num2;
+	
+	
+	printf("%d+%d=%d\n",num1,num2,sum);
+	printf("%d-%d=%d\n",num1,num2,sub);
+	printf("%d*%d=%d\n",num1,num2,mult);
+	printf("%d/%d=%d\n",num1,num2,divi);
+	return 0;
+	
+}
